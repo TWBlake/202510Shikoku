@@ -37,38 +37,45 @@
         /* ================= 頁首與簡介區塊 (Hero & Intro) ================= */
         .hero-section {
             text-align: center;
-            padding: 60px 20px 40px;
-            background-color: #ffffff;
-            border-bottom: 1px solid #eaeaea;
+            /* 增加上下留白，讓壯闊的背景圖露出更多 */
+            padding: 120px 20px 100px;
+            /* 加入半透明黑色濾鏡，疊加在你提供的圖片網址上 */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7)), url('https://discover-chushi-japan.com/wp-content/uploads/2024/05/%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B%E5%A4%A7-1400x720.jpg');
+            background-size: cover;
+            background-position: center center;
+            border-bottom: none;
             margin-bottom: 40px;
         }
 
         .hero-date {
             font-size: 16px;
-            color: var(--primary-color);
+            /* 換成亮沙金色，在深色背景上會非常吸睛 */
+            color: #f7dca1;
             letter-spacing: 2px;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
             font-weight: 500;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
         }
 
         .hero-title {
-            font-size: 36px;
+            font-size: 40px; /* 標題稍微放大更有氣勢 */
             font-weight: bold;
-            color: #111;
+            color: #ffffff; /* 改為純白 */
             margin: 0 0 20px 0;
-            letter-spacing: 3px;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
         }
 
         .hero-intro {
             max-width: 700px;
             margin: 0 auto;
             font-size: 16px;
-            color: var(--text-light);
+            color: #fdfdfd; /* 改為純白 */
             text-align: justify;
             text-justify: inter-ideograph;
             line-height: 1.8;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.9);
         }
-
         /* ================= 時間軸區塊 (Timeline) ================= */
         .section-title {
             text-align: center;
